@@ -18,6 +18,24 @@
       "hasSounds": true,
       "addedAt": "2026-12-01T06:18:51Z",
       "updatedAt": "2026-12-01T07:40:17Z"
+    },
+    {
+      "id": "ngoc-rong-khi-dao",
+      "name": "Ngọc Rồng Khí Đạo",
+      "author": "Cá nhân",
+      "version": "1.0.0",
+      "path": "https://pub-99aebad2998d4b858d57c87608e30a6e.r2.dev/themes/ngoc-rong-khi-dao",
+      "manifest": "https://pub-99aebad2998d4b858d57c87608e30a6e.r2.dev/themes/ngoc-rong-khi-dao/theme.json",
+      "cover": "https://pub-99aebad2998d4b858d57c87608e30a6e.r2.dev/themes/ngoc-rong-khi-dao/media/cover.png",
+      "screenshots": [
+        "https://pub-99aebad2998d4b858d57c87608e30a6e.r2.dev/themes/ngoc-rong-khi-dao/media/cover.png",
+        "https://pub-99aebad2998d4b858d57c87608e30a6e.r2.dev/themes/ngoc-rong-khi-dao/media/background.jpg"
+      ],
+      "hasIcons": true,
+      "hasMusic": false,
+      "hasSounds": true,
+      "addedAt": "2026-12-01T10:09:47Z",
+      "updatedAt": "2026-12-01T10:09:47Z"
     }
   ],
   "icons": [
@@ -34,6 +52,20 @@
       "theme": "phieu-luu-8bit",
       "addedAt": "2026-12-01T06:29:45Z",
       "updatedAt": "2026-12-01T07:40:17Z"
+    },
+    {
+      "id": "ngoc-rong-khi-dao",
+      "name": "Ngọc Rồng Khí Đạo",
+      "author": "Cá nhân",
+      "version": "1.0.0",
+      "description": "Bộ biểu tượng của chủ đề Ngọc Rồng Khí Đạo",
+      "path": "https://pub-99aebad2998d4b858d57c87608e30a6e.r2.dev/icons/ngoc-rong-khi-dao",
+      "manifest": "https://pub-99aebad2998d4b858d57c87608e30a6e.r2.dev/icons/ngoc-rong-khi-dao/pack.json",
+      "cover": "https://pub-99aebad2998d4b858d57c87608e30a6e.r2.dev/icons/ngoc-rong-khi-dao/preview.png",
+      "colour": true,
+      "theme": "ngoc-rong-khi-dao",
+      "addedAt": "2026-12-01T10:09:47Z",
+      "updatedAt": "2026-12-01T10:09:47Z"
     }
   ]
 }
