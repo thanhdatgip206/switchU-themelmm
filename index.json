@@ -36,6 +36,24 @@
       "hasSounds": true,
       "addedAt": "2026-12-01T10:09:47Z",
       "updatedAt": "2026-12-01T10:09:47Z"
+    },
+    {
+      "id": "hoang-hon-thanh-pho",
+      "name": "Hoàng Hôn Thành Phố",
+      "author": "Cá nhân",
+      "version": "1.0.0",
+      "path": "https://pub-99aebad2998d4b858d57c87608e30a6e.r2.dev/themes/hoang-hon-thanh-pho",
+      "manifest": "https://pub-99aebad2998d4b858d57c87608e30a6e.r2.dev/themes/hoang-hon-thanh-pho/theme.json",
+      "cover": "https://pub-99aebad2998d4b858d57c87608e30a6e.r2.dev/themes/hoang-hon-thanh-pho/media/cover.png",
+      "screenshots": [
+        "https://pub-99aebad2998d4b858d57c87608e30a6e.r2.dev/themes/hoang-hon-thanh-pho/media/cover.png",
+        "https://pub-99aebad2998d4b858d57c87608e30a6e.r2.dev/themes/hoang-hon-thanh-pho/media/background.jpg"
+      ],
+      "hasIcons": true,
+      "hasMusic": true,
+      "hasSounds": true,
+      "addedAt": "2026-12-01T10:41:24Z",
+      "updatedAt": "2026-12-01T10:41:24Z"
     }
   ],
   "icons": [
@@ -66,6 +84,20 @@
       "theme": "ngoc-rong-khi-dao",
       "addedAt": "2026-12-01T10:09:47Z",
       "updatedAt": "2026-12-01T10:09:47Z"
+    },
+    {
+      "id": "hoang-hon-thanh-pho",
+      "name": "Hoàng Hôn Thành Phố",
+      "author": "Cá nhân",
+      "version": "1.0.0",
+      "description": "Bộ biểu tượng của chủ đề Hoàng Hôn Thành Phố",
+      "path": "https://pub-99aebad2998d4b858d57c87608e30a6e.r2.dev/icons/hoang-hon-thanh-pho",
+      "manifest": "https://pub-99aebad2998d4b858d57c87608e30a6e.r2.dev/icons/hoang-hon-thanh-pho/pack.json",
+      "cover": "https://pub-99aebad2998d4b858d57c87608e30a6e.r2.dev/icons/hoang-hon-thanh-pho/preview.png",
+      "colour": true,
+      "theme": "hoang-hon-thanh-pho",
+      "addedAt": "2026-12-01T10:41:24Z",
+      "updatedAt": "2026-12-01T10:41:24Z"
     }
   ]
 }
