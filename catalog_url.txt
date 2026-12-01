@@ -1,0 +1,2 @@
+# SwitchU: dong 1 = catalog chinh, dong 2+ = catalog phu (moi dong 1 URL index.json)
+https://raw.githubusercontent.com/thanhdatgip206/switchU-themelmm/main/index.json

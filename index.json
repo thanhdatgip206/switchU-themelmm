@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "themes": [
+    {
+      "id": "phieu-luu-8bit",
+      "name": "Phiêu Lưu 8-Bit",
+      "author": "Cá nhân",
+      "version": "1.0.1",
+      "path": "https://pub-99aebad2998d4b858d57c87608e30a6e.r2.dev/themes/phieu-luu-8bit",
+      "manifest": "https://pub-99aebad2998d4b858d57c87608e30a6e.r2.dev/themes/phieu-luu-8bit/theme.json",
+      "cover": "https://pub-99aebad2998d4b858d57c87608e30a6e.r2.dev/themes/phieu-luu-8bit/media/cover.png",
+      "screenshots": [
+        "https://pub-99aebad2998d4b858d57c87608e30a6e.r2.dev/themes/phieu-luu-8bit/media/cover.png",
+        "https://pub-99aebad2998d4b858d57c87608e30a6e.r2.dev/themes/phieu-luu-8bit/media/background.png"
+      ],
+      "hasIcons": true,
+      "hasMusic": true,
+      "hasSounds": true,
+      "addedAt": "2026-12-01T06:18:51Z",
+      "updatedAt": "2026-12-01T07:40:17Z"
+    }
+  ],
+  "icons": [
+    {
+      "id": "phieu-luu-8bit",
+      "name": "Phiêu Lưu 8-Bit",
+      "author": "Cá nhân",
+      "version": "1.0.1",
+      "description": "Bộ biểu tượng của chủ đề Phiêu Lưu 8-Bit",
+      "path": "https://pub-99aebad2998d4b858d57c87608e30a6e.r2.dev/icons/phieu-luu-8bit",
+      "manifest": "https://pub-99aebad2998d4b858d57c87608e30a6e.r2.dev/icons/phieu-luu-8bit/pack.json",
+      "cover": "https://pub-99aebad2998d4b858d57c87608e30a6e.r2.dev/icons/phieu-luu-8bit/preview.png",
+      "colour": true,
+      "theme": "phieu-luu-8bit",
+      "addedAt": "2026-12-01T06:29:45Z",
+      "updatedAt": "2026-12-01T07:40:17Z"
+    }
+  ]
+}
