@@ -105,21 +105,23 @@
       "id": "noel-lang-chai",
       "name": "Noel Làng Chài",
       "author": "Làng Mắm Muối",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "item": "noel_lang_chai",
       "xu": 50,
-      "tep": "noel-lang-chai-1.0.0.zip",
+      "tep": "noel-lang-chai-1.1.0.zip",
       "cover": "https://pub-99aebad2998d4b858d57c87608e30a6e.r2.dev/themes/noel-lang-chai/media/cover.png",
       "screenshots": [
         "https://pub-99aebad2998d4b858d57c87608e30a6e.r2.dev/themes/noel-lang-chai/media/cover.png",
         "https://pub-99aebad2998d4b858d57c87608e30a6e.r2.dev/themes/noel-lang-chai/media/background.jpg",
+        "https://pub-99aebad2998d4b858d57c87608e30a6e.r2.dev/themes/noel-lang-chai/media/bg_chieu.jpg",
+        "https://pub-99aebad2998d4b858d57c87608e30a6e.r2.dev/themes/noel-lang-chai/media/bg_dem.jpg",
         "https://pub-99aebad2998d4b858d57c87608e30a6e.r2.dev/themes/noel-lang-chai/media/lock.jpg"
       ],
       "hasIcons": true,
       "hasMusic": true,
       "hasSounds": true,
       "addedAt": "2026-12-05T04:16:21Z",
-      "updatedAt": "2026-12-05T04:16:21Z"
+      "updatedAt": "2026-12-07T13:32:32Z"
     }
   ]
 }
