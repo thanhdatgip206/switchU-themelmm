@@ -41,7 +41,7 @@
       "id": "hoang-hon-thanh-pho",
       "name": "Hoàng Hôn Thành Phố",
       "author": "Cá nhân",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "path": "https://pub-99aebad2998d4b858d57c87608e30a6e.r2.dev/themes/hoang-hon-thanh-pho",
       "manifest": "https://pub-99aebad2998d4b858d57c87608e30a6e.r2.dev/themes/hoang-hon-thanh-pho/theme.json",
       "cover": "https://pub-99aebad2998d4b858d57c87608e30a6e.r2.dev/themes/hoang-hon-thanh-pho/media/cover.png",
@@ -53,7 +53,7 @@
       "hasMusic": true,
       "hasSounds": true,
       "addedAt": "2026-12-01T10:41:24Z",
-      "updatedAt": "2026-12-01T10:41:24Z"
+      "updatedAt": "2026-12-08T09:16:32Z"
     }
   ],
   "icons": [
@@ -89,7 +89,7 @@
       "id": "hoang-hon-thanh-pho",
       "name": "Hoàng Hôn Thành Phố",
       "author": "Cá nhân",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Bộ biểu tượng của chủ đề Hoàng Hôn Thành Phố",
       "path": "https://pub-99aebad2998d4b858d57c87608e30a6e.r2.dev/icons/hoang-hon-thanh-pho",
       "manifest": "https://pub-99aebad2998d4b858d57c87608e30a6e.r2.dev/icons/hoang-hon-thanh-pho/pack.json",
@@ -97,7 +97,7 @@
       "colour": true,
       "theme": "hoang-hon-thanh-pho",
       "addedAt": "2026-12-01T10:41:24Z",
-      "updatedAt": "2026-12-01T10:41:24Z"
+      "updatedAt": "2026-12-08T09:16:32Z"
     }
   ],
   "xuThemes": [
